@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option csharp_namespace = "GrpcOtelDemo";
+
+import "google/protobuf/empty.proto";
+
+package greet;
+
+service Greeter {
+  rpc SayHello (google.protobuf.Empty) returns (HelloReply);
+}
+
+message HelloReply {
+  string message = 1;
+}
